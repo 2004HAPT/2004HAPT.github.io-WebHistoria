@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recursos y Necesidades de México — UAC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-brand">
+      <span class="nav-abbr">UAC</span>
+      <span class="nav-sep">·</span>
+      <span class="nav-title">Recursos y Necesidades de México</span>
+    </div>
+    <div class="nav-links">
+      <a href="#comercio" class="nav-link" data-section="0">3.1 Comercio</a>
+      <a href="#balanza" class="nav-link" data-section="1">3.2 Balanza</a>
+      <a href="#gasto" class="nav-link" data-section="2">3.3 Gasto</a>
+      <a href="#inflacion" class="nav-link" data-section="3">3.4 Inflación</a>
+    </div>
+    <div class="nav-progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">Facultad de Ingeniería · Octavo Semestre · 2026</div>
+      <h1 class="hero-title">
+        <span class="hero-line line-1">Economía</span>
+        <span class="hero-line line-2">Mexicana</span>
+        <span class="hero-line line-3 italic">en Análisis</span>
+      </h1>
+      <p class="hero-sub">Comercio Exterior · Balanza de Pagos · Gasto Gubernamental · Inflación y Deflación</p>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">Alumno</span>
+          <span class="meta-value">Hugo Alberto Patiño Tun</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label">Docente</span>
+          <span class="meta-value">Julio C. García Fajardo</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label">Grupo</span>
+          <span class="meta-value">A · 2026</span>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Explorar temas</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card" data-val="6481" data-suffix="M" data-prefix="$" data-label="Déficit comercial enero 2026 (USD)"></div>
+      <div class="stat-card" data-val="4.02" data-suffix="%" data-label="Inflación anual feb. 2026"></div>
+      <div class="stat-card" data-val="8200" data-suffix="M" data-prefix="$" data-label="Déficit cuenta corriente 2025 (USD)"></div>
+      <div class="stat-card" data-val="251875" data-suffix="M" data-prefix="$" data-label="Reservas internacionales 2025 (USD)"></div>
+    </div>
+  </section>
+
+  <!-- SECTION TABS -->
+  <div class="section-tabs" id="sectionTabs">
+    <button class="stab active" data-target="comercio">
+      <span class="stab-num">3.1</span>
+      <span class="stab-label">Comercio Exterior</span>
+    </button>
+    <button class="stab" data-target="balanza">
+      <span class="stab-num">3.2</span>
+      <span class="stab-label">Balanza de Pagos</span>
+    </button>
+    <button class="stab" data-target="gasto">
+      <span class="stab-num">3.3</span>
+      <span class="stab-label">Gasto y Déficit</span>
+    </button>
+    <button class="stab" data-target="inflacion">
+      <span class="stab-num">3.4</span>
+      <span class="stab-label">Inflación y Deflación</span>
+    </button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- 3.1 COMERCIO EXTERIOR -->
+    <section class="topic-section active" id="comercio">
+      <div class="topic-header">
+        <div class="topic-number">3.1</div>
+        <div class="topic-title-block">
+          <h2 class="topic-title">Comercio Exterior</h2>
+          <p class="topic-date">Datos: enero 2026 · 23/03/2026</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+
+        <!-- Big stat row -->
+        <div class="big-stat-row">
+          <div class="big-stat negative">
+            <div class="bs-label">Déficit Comercial</div>
+            <div class="bs-value">$6,481<span>M USD</span></div>
+            <div class="bs-note">enero 2026 vs superávit $2,430M en dic. 2025</div>
+          </div>
+          <div class="big-stat positive">
+            <div class="bs-label">Exportaciones Totales</div>
+            <div class="bs-value">$48,008<span>M USD</span></div>
+            <div class="bs-note">+8.1% anual</div>
+          </div>
+          <div class="big-stat neutral">
+            <div class="bs-label">Importaciones Totales</div>
+            <div class="bs-value">$54,489<span>M USD</span></div>
+            <div class="bs-note">+9.8% anual</div>
+          </div>
+        </div>
+
+        <!-- Chart: Exportaciones -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Composición de Exportaciones — Enero 2026</h3>
+          <div class="donut-wrap">
+            <div class="donut-chart" id="donutExport">
+              <svg viewBox="0 0 200 200" class="donut-svg">
+                <circle class="donut-ring" cx="100" cy="100" r="70" />
+                <circle class="donut-segment seg-1" cx="100" cy="100" r="70"
+                  stroke-dasharray="428.47 11.54"
+                  stroke-dashoffset="110" />
+                <circle class="donut-segment seg-2" cx="100" cy="100" r="70"
+                  stroke-dasharray="11.54 428.47"
+                  stroke-dashoffset="-318.47" />
+              </svg>
+              <div class="donut-center">
+                <span class="donut-total">$48,008M</span>
+                <span class="donut-label">Total</span>
+              </div>
+            </div>
+            <div class="donut-legend">
+              <div class="legend-item">
+                <span class="legend-dot dot-1"></span>
+                <div>
+                  <div class="legend-name">No Petroleras</div>
+                  <div class="legend-val">$46,897M — 97.7%</div>
+                  <div class="legend-sub">+9.8% anual</div>
+                </div>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot dot-2"></span>
+                <div>
+                  <div class="legend-name">Petroleras</div>
+                  <div class="legend-val">$1,111M — 2.3%</div>
+                  <div class="legend-sub">−33.5% anual</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart: Importaciones por tipo -->
+        <div class="chart-card">
+          <h3 class="card-title">Estructura de Importaciones</h3>
+          <div class="bar-chart" id="barImport">
+            <div class="bar-item">
+              <div class="bar-label">Bienes de Uso Intermedio</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="--w:79.2%; --color: var(--accent1)"></div>
+              </div>
+              <div class="bar-pct">79.2% · +14.2%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">Bienes de Consumo</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="--w:12.8%; --color: var(--accent2)"></div>
+              </div>
+              <div class="bar-pct">12.8%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">Bienes de Capital</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="--w:8%; --color: var(--accent3)"></div>
+              </div>
+              <div class="bar-pct">8.0%</div>
+            </div>
+          </div>
+          <p class="card-note">Valor total: $54,489M USD · ene. 2026</p>
+        </div>
+
+        <!-- Petroleo detail -->
+        <div class="chart-card">
+          <h3 class="card-title">Exportaciones Petroleras</h3>
+          <div class="detail-rows">
+            <div class="detail-row">
+              <span class="dr-label">Petróleo Crudo</span>
+              <span class="dr-value">$608M</span>
+            </div>
+            <div class="detail-row">
+              <span class="dr-label">Otros Productos Pet.</span>
+              <span class="dr-value">$502M</span>
+            </div>
+            <div class="detail-row">
+              <span class="dr-label">Precio Mezcla Mexicana</span>
+              <span class="dr-value highlight-neg">$55.34/barril</span>
+            </div>
+            <div class="detail-row">
+              <span class="dr-label">Variación vs ene. 2025</span>
+              <span class="dr-value highlight-neg">−$11.55/barril</span>
+            </div>
+            <div class="detail-row">
+              <span class="dr-label">Volumen exportado</span>
+              <span class="dr-value highlight-neg">0.355 Mbd</span>
+            </div>
+            <div class="detail-row">
+              <span class="dr-label">Volumen ene. 2025</span>
+              <span class="dr-value">0.585 Mbd</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tensiones Mexico-EEUU -->
+        <div class="info-card wide accent-card">
+          <h3 class="card-title">⚡ Tensiones México — EE.UU. (Contexto 2026)</h3>
+          <div class="tension-grid">
+            <div class="tension-item">
+              <div class="tension-icon">🏭</div>
+              <div class="tension-title">Aranceles</div>
+              <div class="tension-desc">EE.UU. amenazó con aranceles del 25%–30% sobre mercancías mexicanas. Más del 80% de exportaciones van a EE.UU.</div>
+            </div>
+            <div class="tension-item">
+              <div class="tension-icon">💊</div>
+              <div class="tension-title">Fentanilo</div>
+              <div class="tension-desc">EE.UU. exigió cooperación contra el tráfico de fentanilo. Trump calificó cárteles como organizaciones terroristas.</div>
+            </div>
+            <div class="tension-item">
+              <div class="tension-icon">🛂</div>
+              <div class="tension-title">Migración</div>
+              <div class="tension-desc">EE.UU. exigió reforzar controles fronterizos y contener el tránsito de migrantes.</div>
+            </div>
+            <div class="tension-item">
+              <div class="tension-icon">📋</div>
+              <div class="tension-title">TMEC 2026</div>
+              <div class="tension-desc">Renegociación programada generó presión adicional, especialmente en reglas de origen del sector automotriz.</div>
+            </div>
+          </div>
+          <div class="tension-note">Intercambio comercial bilateral supera los $800,000M anuales · Sheinbaum apostó por el diálogo y la vía diplomática.</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3.2 BALANZA DE PAGOS -->
+    <section class="topic-section" id="balanza">
+      <div class="topic-header">
+        <div class="topic-number">3.2</div>
+        <div class="topic-title-block">
+          <h2 class="topic-title">Balanza de Pagos</h2>
+          <p class="topic-date">Datos anuales 2025 · Banco de México · 23/03/2026</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+
+        <div class="big-stat-row">
+          <div class="big-stat negative">
+            <div class="bs-label">Déficit Cuenta Corriente</div>
+            <div class="bs-value">$8,200<span>M USD</span></div>
+            <div class="bs-note">0.4% del PIB · vs 0.9% en 2024</div>
+          </div>
+          <div class="big-stat negative">
+            <div class="bs-label">Déficit Cuenta de Capital</div>
+            <div class="bs-value">$27<span>M USD</span></div>
+            <div class="bs-note">Mínimo histórico</div>
+          </div>
+          <div class="big-stat positive">
+            <div class="bs-label">Reservas Internacionales</div>
+            <div class="bs-value">$251,875<span>M USD</span></div>
+            <div class="bs-note">Cierre 2025 · Banxico</div>
+          </div>
+        </div>
+
+        <!-- Waterfall: Cuenta Corriente -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Descomposición Cuenta Corriente 2025 (Millones USD)</h3>
+          <div class="waterfall">
+            <div class="wf-item wf-negative">
+              <div class="wf-label">Bienes y Servicios</div>
+              <div class="wf-bar-wrap">
+                <div class="wf-bar" style="--w:18%; background: var(--neg)"></div>
+                <span class="wf-val">−10,658</span>
+              </div>
+            </div>
+            <div class="wf-item wf-negative">
+              <div class="wf-label">Ingreso Primario</div>
+              <div class="wf-bar-wrap">
+                <div class="wf-bar" style="--w:100%; background: var(--neg)"></div>
+                <span class="wf-val">−59,008</span>
+              </div>
+            </div>
+            <div class="wf-item wf-positive">
+              <div class="wf-label">Ingreso Secundario</div>
+              <div class="wf-bar-wrap">
+                <div class="wf-bar" style="--w:96%; background: var(--pos)"></div>
+                <span class="wf-val">+61,467</span>
+              </div>
+            </div>
+            <div class="wf-item wf-result">
+              <div class="wf-label">= Déficit Neto</div>
+              <div class="wf-bar-wrap">
+                <div class="wf-bar" style="--w:14%; background: var(--accent2)"></div>
+                <span class="wf-val">−8,200</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cuenta Financiera -->
+        <div class="chart-card">
+          <h3 class="card-title">Cuenta Financiera 2025</h3>
+          <div class="finance-items">
+            <div class="fi-row fi-negative">
+              <div class="fi-label">IED (Inversión Extranjera Directa)</div>
+              <div class="fi-detail">Pasivos: $43,085M · Activos: $11,288M</div>
+              <div class="fi-net fi-neg">Endeu. neto: $31,797M</div>
+            </div>
+            <div class="fi-row fi-positive">
+              <div class="fi-label">Inversión de Cartera</div>
+              <div class="fi-net fi-pos">Préstamo neto: $14,696M</div>
+            </div>
+            <div class="fi-row fi-positive">
+              <div class="fi-label">Derivados Financieros</div>
+              <div class="fi-net fi-pos">Préstamo neto: $4,329M</div>
+            </div>
+            <div class="fi-row fi-negative">
+              <div class="fi-label">Otra Inversión</div>
+              <div class="fi-net fi-neg">Endeu. neto: $3,471M</div>
+            </div>
+            <div class="fi-row fi-positive">
+              <div class="fi-label">Activos de Reserva</div>
+              <div class="fi-net fi-pos">+$11,389M</div>
+            </div>
+            <div class="fi-row fi-total">
+              <div class="fi-label">TOTAL CUENTA FINANCIERA</div>
+              <div class="fi-net">Endeu. neto: $4,854M</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reservas -->
+        <div class="info-card">
+          <h3 class="card-title">🏦 Reservas Internacionales</h3>
+          <p class="card-text">Son activos financieros en moneda extranjera que Banxico mantiene e invierte en el exterior. Funcionan como <strong>seguro ante contingencias</strong> macroeconómicas y financieras.</p>
+          <div class="reserve-components">
+            <div class="rc-item"><span>📜</span> Valores gubernamentales (EE.UU., Europa, Japón, Reino Unido)</div>
+            <div class="rc-item"><span>🏦</span> Depósitos en bancos de alta calificación</div>
+            <div class="rc-item"><span>🥇</span> Oro</div>
+            <div class="rc-item"><span>🌐</span> Activos en el FMI</div>
+          </div>
+          <div class="reserve-note">La <strong>Comisión de Cambios</strong> (SHCP + Banxico) es la única instancia autorizada para decidir su uso.</div>
+        </div>
+
+        <!-- Mejora vs 2024 -->
+        <div class="comparison-card wide">
+          <h3 class="card-title">Mejora de la Cuenta Corriente 2024 → 2025</h3>
+          <div class="compare-row">
+            <div class="compare-year">
+              <div class="cy-year">2024</div>
+              <div class="cy-val negative">$16,696M déficit</div>
+              <div class="cy-pib">0.9% del PIB</div>
+            </div>
+            <div class="compare-arrow">
+              <div class="arrow-line"></div>
+              <div class="arrow-label">−51% reducción</div>
+            </div>
+            <div class="compare-year">
+              <div class="cy-year">2025</div>
+              <div class="cy-val positive">$8,200M déficit</div>
+              <div class="cy-pib">0.4% del PIB</div>
+            </div>
+          </div>
+          <p class="card-note">Impulsada por ampliación del superávit no petrolero: $2,686M (2024) → $26,323M (2025)</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3.3 GASTO Y DÉFICIT -->
+    <section class="topic-section" id="gasto">
+      <div class="topic-header">
+        <div class="topic-number">3.3</div>
+        <div class="topic-title-block">
+          <h2 class="topic-title">Gasto y Déficit Gubernamental</h2>
+          <p class="topic-date">27/03/2026</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+
+        <!-- Definiciones interactivas -->
+        <div class="def-grid wide">
+          <div class="def-card" data-def="gasto">
+            <div class="def-num">01</div>
+            <h4 class="def-title">Gasto</h4>
+            <p class="def-text">Erogación de dinero para adquirir bienes/servicios o cumplir obligaciones. En gobierno: salidas del erario para financiar funciones del Estado.</p>
+          </div>
+          <div class="def-card" data-def="deficit">
+            <div class="def-num">02</div>
+            <h4 class="def-title">Déficit</h4>
+            <p class="def-text">Situación donde egresos superan ingresos. En sector público: gasto gubernamental excede ingresos fiscales, generando necesidad de endeudamiento.</p>
+          </div>
+          <div class="def-card" data-def="gasto-gub">
+            <div class="def-num">03</div>
+            <h4 class="def-title">Gasto Gubernamental</h4>
+            <p class="def-text">Total de erogaciones para financiar actividades públicas: educación, salud, infraestructura, seguridad, servicios. Definido por el Presupuesto de Egresos de la Federación.</p>
+          </div>
+          <div class="def-card" data-def="decil">
+            <div class="def-num">04</div>
+            <h4 class="def-title">Decil</h4>
+            <p class="def-text">Cada uno de los 10 grupos de familias para calcular la distribución del ingreso. Si fuera perfecta, cada decil (10% familias) recibiría 10% del ingreso total.</p>
+          </div>
+          <div class="def-card" data-def="pobreza">
+            <div class="def-num">05</div>
+            <h4 class="def-title">Pobreza Extrema</h4>
+            <p class="def-text">Según INEGI: condición en que el ingreso total del hogar es menor al valor de la canasta alimentaria.</p>
+          </div>
+          <div class="def-card" data-def="shcp">
+            <div class="def-num">06</div>
+            <h4 class="def-title">SHCP</h4>
+            <p class="def-text">Secretaría de Hacienda y Crédito Público. Institución principal que aplica la política fiscal en México. Su titular es designado por el Presidente de la República.</p>
+          </div>
+        </div>
+
+        <!-- Instituciones -->
+        <div class="institutions-card wide">
+          <h3 class="card-title">Instituciones Clave en la Política Fiscal</h3>
+          <div class="inst-flow">
+            <div class="inst-box">
+              <div class="inst-icon">🏛️</div>
+              <div class="inst-name">Congreso de la Unión</div>
+              <div class="inst-role">Aprueba el Presupuesto de Egresos de la Federación anualmente</div>
+            </div>
+            <div class="inst-arrow">→</div>
+            <div class="inst-box highlight-inst">
+              <div class="inst-icon">💼</div>
+              <div class="inst-name">SHCP</div>
+              <div class="inst-role">Aplica la política fiscal, administra ingresos y egresos del gobierno federal</div>
+            </div>
+            <div class="inst-arrow">↔</div>
+            <div class="inst-box">
+              <div class="inst-icon">🏦</div>
+              <div class="inst-name">BANXICO</div>
+              <div class="inst-role">Banco Central. Emite y regula el dinero. Implementa política monetaria</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Distribución del ingreso -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Distribución del Ingreso Nacional en México — Desigualdad por Deciles</h3>
+          <p class="card-subtitle">Representación conceptual de la inequitativa distribución (en una distribución perfecta, cada barra sería 10%)</p>
+          <div class="decil-chart">
+            <div class="decil-item" style="--h:2%"><div class="decil-bar"></div><span class="decil-label">D1</span></div>
+            <div class="decil-item" style="--h:3%"><div class="decil-bar"></div><span class="decil-label">D2</span></div>
+            <div class="decil-item" style="--h:4%"><div class="decil-bar"></div><span class="decil-label">D3</span></div>
+            <div class="decil-item" style="--h:5%"><div class="decil-bar"></div><span class="decil-label">D4</span></div>
+            <div class="decil-item" style="--h:7%"><div class="decil-bar"></div><span class="decil-label">D5</span></div>
+            <div class="decil-item" style="--h:9%"><div class="decil-bar"></div><span class="decil-label">D6</span></div>
+            <div class="decil-item" style="--h:11%"><div class="decil-bar"></div><span class="decil-label">D7</span></div>
+            <div class="decil-item" style="--h:14%"><div class="decil-bar"></div><span class="decil-label">D8</span></div>
+            <div class="decil-item" style="--h:18%"><div class="decil-bar"></div><span class="decil-label">D9</span></div>
+            <div class="decil-item decil-top" style="--h:27%"><div class="decil-bar"></div><span class="decil-label">D10</span></div>
+          </div>
+          <div class="decil-note">El decil 10 concentra ~27% del ingreso total, mientras los primeros 4 deciles apenas alcanzan ~14% combinado.</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3.4 INFLACIÓN Y DEFLACIÓN -->
+    <section class="topic-section" id="inflacion">
+      <div class="topic-header">
+        <div class="topic-number">3.4</div>
+        <div class="topic-title-block">
+          <h2 class="topic-title">Inflación y Deflación</h2>
+          <p class="topic-date">Datos INEGI · Boletín INPC · febrero 2026 · 17/04/2026</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+
+        <div class="big-stat-row">
+          <div class="big-stat negative">
+            <div class="bs-label">INPC febrero 2026</div>
+            <div class="bs-value">144.307</div>
+            <div class="bs-note">+0.50% mensual</div>
+          </div>
+          <div class="big-stat negative">
+            <div class="bs-label">Inflación Anual</div>
+            <div class="bs-value">4.02<span>%</span></div>
+            <div class="bs-note">vs 3.77% en feb. 2025</div>
+          </div>
+          <div class="big-stat neutral">
+            <div class="bs-label">Índice Subyacente</div>
+            <div class="bs-value">4.50<span>%</span></div>
+            <div class="bs-note">anual · +0.46% mensual</div>
+          </div>
+        </div>
+
+        <!-- Índices subyacente vs no subyacente -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Índices Subyacente vs No Subyacente — feb. 2026 vs feb. 2025</h3>
+          <div class="compare-bars">
+            <div class="cb-group">
+              <div class="cb-title">Variación Mensual</div>
+              <div class="cb-item">
+                <span class="cb-label">Subyacente 2026</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:46%; --col: var(--accent1)"></div></div>
+                <span class="cb-val">0.46%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">Subyacente 2025</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:48%; --col: var(--accent1-light)"></div></div>
+                <span class="cb-val">0.48%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">No Subyacente 2026</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:64%; --col: var(--accent2)"></div></div>
+                <span class="cb-val">0.64%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">No Subyacente 2025</span>
+                <div class="cb-track"><div class="cb-fill neg-fill" style="--w:20%; --col: var(--neg)"></div></div>
+                <span class="cb-val neg-val">−0.39%</span>
+              </div>
+            </div>
+            <div class="cb-group">
+              <div class="cb-title">Variación Anual</div>
+              <div class="cb-item">
+                <span class="cb-label">Subyacente 2026</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:90%; --col: var(--accent1)"></div></div>
+                <span class="cb-val">4.50%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">Subyacente 2025</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:73%; --col: var(--accent1-light)"></div></div>
+                <span class="cb-val">3.65%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">No Subyacente 2026</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:49%; --col: var(--accent2)"></div></div>
+                <span class="cb-val">2.44%</span>
+              </div>
+              <div class="cb-item">
+                <span class="cb-label">No Subyacente 2025</span>
+                <div class="cb-track"><div class="cb-fill" style="--w:82%; --col: var(--accent2-light)"></div></div>
+                <span class="cb-val">4.08%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Productos con mayor impacto -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Productos con Mayor Incidencia en Inflación — feb. 2026</h3>
+          <div class="products-wrap">
+            <div class="products-col">
+              <div class="prod-header prod-up">↑ Al alza</div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Limón</span>
+                <span class="prod-pct">+25.97%</span>
+              </div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Jitomate</span>
+                <span class="prod-pct">+22.51%</span>
+              </div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Papa y tubérculos</span>
+                <span class="prod-pct">+20.86%</span>
+              </div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Tomate verde</span>
+                <span class="prod-pct">+18.89%</span>
+              </div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Plátanos</span>
+                <span class="prod-pct">+10.79%</span>
+              </div>
+              <div class="prod-item prod-alza">
+                <span class="prod-name">Cigarrillos</span>
+                <span class="prod-pct">+2.27%</span>
+              </div>
+            </div>
+            <div class="products-col">
+              <div class="prod-header prod-down">↓ A la baja</div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Cebolla</span>
+                <span class="prod-pct">−8.40%</span>
+              </div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Chile serrano</span>
+                <span class="prod-pct">−6.76%</span>
+              </div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Calabacita</span>
+                <span class="prod-pct">−4.70%</span>
+              </div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Huevo</span>
+                <span class="prod-pct">−2.63%</span>
+              </div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Gas doméstico LP</span>
+                <span class="prod-pct">−1.84%</span>
+              </div>
+              <div class="prod-item prod-baja">
+                <span class="prod-name">Frijol</span>
+                <span class="prod-pct">−1.81%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inflación por categoría -->
+        <div class="chart-card wide">
+          <h3 class="card-title">Inflación Anual por Categoría de Consumo — feb. 2026</h3>
+          <div class="category-bars">
+            <div class="cat-item">
+              <span class="cat-label">Bebidas alcohólicas, tabaco</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:81.2%; --col:#e74c3c"></div></div>
+              <span class="cat-val">8.12%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Restaurantes y alojamiento</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:72.2%; --col:#e67e22"></div></div>
+              <span class="cat-val">7.22%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Servicios educativos</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:60.3%; --col:#f39c12"></div></div>
+              <span class="cat-val">6.03%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Cuidado personal</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:55.3%; --col:#d4ac0d"></div></div>
+              <span class="cat-val">5.53%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Alimentos y bebidas</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:51.6%; --col:#27ae60"></div></div>
+              <span class="cat-val">5.16%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Salud</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:52.1%; --col:#16a085"></div></div>
+              <span class="cat-val">5.21%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">INPC General</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:40.2%; --col:var(--accent1)"></div></div>
+              <span class="cat-val">4.02%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Transporte</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:14.4%; --col:#3498db"></div></div>
+              <span class="cat-val">1.44%</span>
+            </div>
+            <div class="cat-item">
+              <span class="cat-label">Información y comunicación</span>
+              <div class="cat-track"><div class="cat-fill" style="--w:0.4%; --col:#9b59b6"></div></div>
+              <span class="cat-val">0.04%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Definiciones inflación -->
+        <div class="def-grid wide">
+          <div class="def-card">
+            <div class="def-num">A</div>
+            <h4 class="def-title">Inflación</h4>
+            <p class="def-text">Aumento sostenido y generalizado de precios. Pérdida del valor adquisitivo de la moneda. Resultado de exceso de demanda ante oferta escasa.</p>
+          </div>
+          <div class="def-card">
+            <div class="def-num">B</div>
+            <h4 class="def-title">Deflación</h4>
+            <p class="def-text">Disminución generalizada de precios. Los productos bajan sin recuperar costos de producción. Puede generar desempleo y recesión.</p>
+          </div>
+          <div class="def-card">
+            <div class="def-num">C</div>
+            <h4 class="def-title">Devaluación</h4>
+            <p class="def-text">Pérdida de valor de la moneda nacional frente a divisas extranjeras. México la experimentó en 1982, 1987 y 1995.</p>
+          </div>
+          <div class="def-card">
+            <div class="def-num">D</div>
+            <h4 class="def-title">Paridad</h4>
+            <p class="def-text">Relación entre el valor de una moneda frente a otra extranjera. Expresa el tipo de cambio entre dos divisas.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-uac">Universidad Autónoma de Campeche</span>
+        <span class="footer-fac">Facultad de Ingeniería · Recursos y Necesidades de México</span>
+      </div>
+      <div class="footer-info">
+        <span>Hugo Alberto Patiño Tun</span>
+        <span>·</span>
+        <span>Octavo Semestre · Grupo A</span>
+        <span>·</span>
+        <span>Dr. Julio C. García Fajardo</span>
+        <span>·</span>
+        <span>2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="App.js"></script>
+</body>
+</html>
